@@ -1,0 +1,14 @@
+# Scorched Guns 2 (Ribs498, GPLv3) portado para o Horizon. Versao de teste: nivel Antigo, com tiro, recarga e animacao em ossos.
+id = "scguns"
+name = "Scorched Guns"
+version = "1.0.0"
+description = "Scorched Guns 2 for Horizon: the Antique tier. Gun Bench, five guns with real bullets and headshots, ammo types, armed mobs, and data files to add your own guns and ammo."
+authors = ["Ribs498", "Pastelb96"]
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+
+[native]
+game = "26.4.1"
+horizon = "0342a42bd8279d6d5ba4b06ef6f3271b797f5667"
+mixins = "4b21053b491513f3991272cca1898e39889de06c"
