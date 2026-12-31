@@ -86,3 +86,9 @@ date = "2026-12-27"
 id = "kotost_satchel"
 reason = "Discontinued by its publisher. Back up your world before loading a save that contains these backpacks."
 date = "2026-12-28"
+
+[[revoked]]
+id = "scguns"
+sha256 = "ad8a459addec7eae4a108df76d2464bdfa162951ab2ad51f9360c1a5774bc4e0"
+reason = "Replaced by 1.0.5: the 1.0.0 release is superseded."
+date = "2026-12-31"
