@@ -39,9 +39,9 @@ categories = ["equipment", "adventure", "mobs"]
 tags = ["guns", "weapons", "scorched-guns", "ammo"]
 
 [[versions]]
-version = "1.0.0"
-published = "2026-12-27"
+version = "1.0.5"
+published = "2026-12-30"
 game = "26.4.1"
 file = "scguns.hmod"
-sha256 = "ad8a459addec7eae4a108df76d2464bdfa162951ab2ad51f9360c1a5774bc4e0"
-changelog = "First release: the Antique tier with five guns, the Gun Bench, ammo and armed mobs."
+sha256 = "2247fa8024844c8a5fab918ccb134fc3886de010c808719663969aa64e47bfae"
+changelog = "Code reorganization, Creative shot sound fix and performance improvements. Armed mobs ignore dead players."
